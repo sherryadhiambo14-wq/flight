@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyWings ✈️ Book Your Flight</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <h1 class="logo">✈️ SkyWings</h1>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Flights</a></li>
+                <li><a href="#">Bookings</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Find Your Perfect Flight</h1>
+            <p>Search and book flights to anywhere in the world</p>
+        </div>
+    </section>
+
+    <!-- Search Form -->
+    <section class="search-section">
+        <div class="container">
+            <form id="flightForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>✈️ From</label>
+                        <input type="text" id="from" placeholder="City or Airport" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>📍 To</label>
+                        <input type="text" id="to" placeholder="City or Airport" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>📅 Departure</label>
+                        <input type="date" id="departure" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>👥 Passengers</label>
+                        <input type="number" id="passengers" min="1" max="10" value="1">
+                    </div>
+
+                    <div class="form-group">
+                        <button type="submit">🔍 Search Flights</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section class="results-section">
+        <div class="container">
+            <div id="results" class="results"></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>© 2026 SkyWings. All rights reserved.</p>
+            <p>Built with ❤️ by Sherry</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
